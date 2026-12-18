@@ -37,7 +37,7 @@ global_example_integ_test_calls = [
     # @@ This is also included in the main geoips repo, but included here for reference.
     # @@ Remove this example for your own repository, add other examples as needed.
     (
-        "$GEOIPS/tests/example_scripts/global_terminator_satzen.sh "
+        "$geoips_repopath/tests/example_scripts/global_terminator_satzen.sh "
         "ahi_hsd "
         "Test-AHI-B13 "
         "$GEOIPS_TESTDATA_DIR/test_data_ahi/data/20200405_0000/HS_H08*"  # noqa: E501
